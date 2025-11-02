@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.terminal-container {
+  border-top: 1px solid #333;
+}
+
+.xterm-viewport {
+  background-color: #1E1E1E !important;
+}
+
+.xterm-screen {
+  padding: 8px;
+}
+
+.xterm-rows {
+  font-family: Menlo, Monaco, "Courier New", monospace !important;
+}
